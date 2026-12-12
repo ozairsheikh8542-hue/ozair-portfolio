@@ -1,47 +1,1391 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Uzair | AI Automation Specialist</title>
-    <meta
-      name="description"
-      content="Portfolio of MD Ozair Siddique (Uzair), an AI Automation Specialist building intelligent workflows, autonomous agents, and scalable AI systems."
-    />
-    <meta name="theme-color" content="#162331" />
-    <script>
-      ;(function () {
-        try {
-          var key = 'uzair-portfolio-theme'
-          var saved = localStorage.getItem(key)
-          var theme =
-            saved === 'light' || saved === 'dark'
-              ? saved
-              : window.matchMedia('(prefers-color-scheme: light)').matches
-                ? 'light'
-                : 'dark'
-          var root = document.documentElement
-          root.setAttribute('data-theme', theme)
-          root.style.colorScheme = theme
-          var meta = document.querySelector('meta[name="theme-color"]')
-          if (meta) {
-            meta.setAttribute('content', theme === 'light' ? '#F2F0EB' : '#162331')
-          }
-        } catch {
-          // Fallback to default dark theme if storage or matchMedia is unavailable.
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MD Ozair Siddique | AI Automation Engineer</title>
+<meta name="description" content="AI automation engineer in New Delhi building voice agents, WhatsApp assistants and CRM workflows with n8n, Vapi and OpenAI.">
+<link rel="canonical" href="https://ozair-portfolio.zarhamm88.workers.dev/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="theme-color" content="#EFEBE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141310" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ozair-portfolio.zarhamm88.workers.dev/">
+<meta property="og:title" content="MD Ozair Siddique | AI Automation Engineer">
+<meta property="og:description" content="Voice agents, WhatsApp assistants and CRM workflows built with n8n, Vapi and OpenAI.">
+<meta property="og:image" content="https://ozair-portfolio.zarhamm88.workers.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MD Ozair Siddique — AI Automation Engineer portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MD Ozair Siddique | AI Automation Engineer">
+<meta name="twitter:description" content="Voice agents, WhatsApp assistants and CRM workflows built with n8n, Vapi and OpenAI.">
+<meta name="twitter:image" content="https://ozair-portfolio.zarhamm88.workers.dev/og-image.png">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="preload" as="font" href="/fonts/space-grotesk-500.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="/fonts/space-mono-400.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="font" href="/fonts/space-mono-700.woff2" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "MD Ozair Siddique",
+  "jobTitle": "AI Automation Engineer",
+  "url": "https://ozair-portfolio.zarhamm88.workers.dev/",
+  "email": "mailto:ozairsheikh8542@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "New Delhi",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Rajiv Gandhi Proudyogiki Vishwavidyalaya"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/md-ozair-siddique-4731983b1",
+    "https://github.com/ozairsiddique-builds"
+  ],
+  "knowsAbout": [
+    "n8n",
+    "Vapi",
+    "OpenAI API",
+    "Retrieval-Augmented Generation",
+    "Pinecone",
+    "WhatsApp Cloud API",
+    "GoHighLevel",
+    "Make.com",
+    "Workflow Automation"
+  ]
+}
+</script>
+<style>
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:500 700;font-display:swap;src:url("/fonts/space-grotesk-500.woff2") format("woff2")}
+@font-face{font-family:"Space Mono";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/space-mono-400.woff2") format("woff2")}
+@font-face{font-family:"Space Mono";font-style:normal;font-weight:700;font-display:swap;src:url("/fonts/space-mono-700.woff2") format("woff2")}
+:root{
+  --bg:#EFEBE2;
+  --ink:#111111;
+  --card:#FFFDF6;
+  --hi:#FFE15A;
+  --blue:#2447F5;
+  --mute:#4A463D;
+  --green:#2E9E4F;
+  --tag-bg:#1F7A3A;
+  --tag-ink:#FFFFFF;
+  --dot:#CFC9BA;
+  --node:#111111;
+  --packet:#E0A800;
+  --c-mute:#D6D0C4;
+  --dots:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='1.5' cy='1.5' r='1.2' fill='%23CFC9BA'/%3E%3C/svg%3E");
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px)
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#141310;--ink:#F4EFE3;--card:#1E1C17;--blue:#93A7FF;--mute:#B5AE9E;
+    --green:#5FD184;--tag-bg:#5FD184;--tag-ink:#111111;--dot:#2B2820;--node:#F4EFE3;--packet:#FFE15A;--c-mute:#3E3A31;--dots:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='1.5' cy='1.5' r='1.2' fill='%232B2820'/%3E%3C/svg%3E");
+    color-scheme:dark
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141310;--ink:#F4EFE3;--card:#1E1C17;--blue:#93A7FF;--mute:#B5AE9E;
+  --green:#5FD184;--tag-bg:#5FD184;--tag-ink:#111111;--dot:#2B2820;--node:#F4EFE3;--packet:#FFE15A;--c-mute:#3E3A31;--dots:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='1.5' cy='1.5' r='1.2' fill='%232B2820'/%3E%3C/svg%3E");
+  color-scheme:dark
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 74px);overflow-x:clip}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+*,*::before,*::after{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg) var(--dots) 0 0/22px 22px;
+  color:var(--ink);
+  font:500 17px/1.6 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  overflow-x:clip
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.025em;font-weight:700}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.skip{position:fixed;left:14px;top:-100px;z-index:80;background:var(--hi);color:#111;border:2px solid var(--ink);padding:10px 14px;font:700 14px "Space Grotesk",sans-serif;text-decoration:none;box-shadow:4px 4px 0 var(--ink)}
+.skip:focus{top:12px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.mono{font-family:"Space Mono",ui-monospace,Menlo,monospace}
+
+/* Circular theme view transition */
+::view-transition-old(root),
+::view-transition-new(root){animation:none;mix-blend-mode:normal}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--bg);border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.scroll-prog{position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--blue);transform-origin:0 50%;transform:scaleX(0);pointer-events:none;z-index:41}
+.logo,.btn,nav a{white-space:nowrap}
+.logo{font-weight:700;font-size:20px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.logo::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--blue);margin-right:8px}
+nav{display:flex;align-items:center;gap:20px;font-size:16px}
+nav a:not(.btn){text-decoration:none;padding:10px 6px;min-height:44px;display:inline-flex;align-items:center}
+nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
+nav a[aria-current="location"]{text-decoration:underline 3px var(--blue);text-underline-offset:6px;font-weight:700}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:700 15px "Space Grotesk",sans-serif;text-decoration:none;box-shadow:4px 4px 0 var(--ink);transition:transform .14s cubic-bezier(.2,.8,.2,1),box-shadow .14s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.y{background:var(--hi);color:#111}
+.btn.s{padding:8px 14px;min-height:40px;box-shadow:3px 3px 0 var(--hi)}
+@media(max-width:920px){nav{gap:10px;font-size:15px}}
+@media(max-width:700px){nav a:not(.btn){display:none}}
+
+.theme{flex:none;width:42px;height:42px;display:inline-grid;place-items:center;padding:0;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.theme:hover{transform:translate(1px,1px);box-shadow:2px 2px 0 var(--ink)}
+.theme svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .theme .sun{display:block}:root:not([data-theme="light"]) .theme .moon{display:none}}
+:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+
+@media(max-width:560px){nav{gap:8px}.logo{font-size:17px}}
+@media(max-width:380px){.wrap{padding:0 16px}.logo{font-size:15px}nav>.btn.s{padding:8px 10px;font-size:13px}.theme{width:38px;height:38px}}
+
+.pill{display:inline-flex;align-items:center;gap:8px;font:400 13px "Space Mono",monospace}
+.pill::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green)}
+#hero{padding:52px 0 60px}
+.hgrid{display:grid;grid-template-columns:1.18fr .82fr;gap:36px;align-items:center}
+h1{font-size:clamp(2.4rem,5.8vw,4.55rem);margin:18px 0 20px}
+.hl{background:var(--hi);color:#111;padding:0 .14em;display:inline-block}
+.rot{position:relative;white-space:nowrap;transition:opacity .2s ease,transform .2s ease}
+.rot.swapping{opacity:0;transform:translateY(4px)}
+.lede{color:var(--mute);max-width:52ch;margin:0 0 28px;font-size:18.5px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+
+.bot-slot{position:relative;min-height:220px;display:flex;align-items:flex-end;justify-content:center;pointer-events:none}
+.bot-bubble{border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:8px 13px;font:700 12px/1.35 "Space Mono",monospace;box-shadow:4px 4px 0 var(--hi);position:relative;max-width:230px;opacity:0;transform:translateY(6px);transition:opacity .25s ease,transform .25s ease}
+.bot-bubble.vis{opacity:1;transform:none}
+.bot-bubble::after{content:"";position:absolute;bottom:-9px;left:22px;width:14px;height:14px;background:var(--card);border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg)}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}.bot-slot{display:none}}
+
+#scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+
+@media(prefers-reduced-motion:no-preference){
+  .in{animation:up .36s cubic-bezier(.2,.8,.2,1)}
+  @keyframes up{from{transform:translateY(8px)}to{transform:none}}
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .5s cubic-bezier(.2,.8,.2,1) var(--d,0ms),transform .5s cubic-bezier(.2,.8,.2,1) var(--d,0ms)}
+  .reveal.is-in{opacity:1;transform:none}
+}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);background:var(--card);box-shadow:6px 6px 0 var(--ink);margin-top:48px}
+.stats div{padding:20px 22px;border-left:2px solid var(--ink)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-size:2.3rem;line-height:1;font-variant-numeric:tabular-nums}
+.stats b em{font-style:normal;color:var(--blue)}
+.stats span{display:block;margin-top:8px;font-size:15px;color:var(--mute)}
+@media(max-width:720px){.stats{grid-template-columns:1fr}.stats div{border-left:0;border-top:2px solid var(--ink)}.stats div:first-child{border-top:0}}
+
+/* Tool-name ticker */
+.ticker-band{position:relative;z-index:1;border-top:2px solid var(--ink);background:var(--hi);color:#111;overflow:hidden}
+.ticker-track{display:flex;width:max-content;align-items:center;gap:28px;padding:11px 0;font:700 13px/1 "Space Mono",monospace;animation:tick 32s linear infinite}
+.ticker-band:hover .ticker-track,.ticker-band:focus-within .ticker-track{animation-play-state:paused}
+.ticker-group{display:flex;align-items:center;gap:28px;padding-right:28px}
+.ticker-dot{display:inline-block;width:7px;height:7px;background:#111;transform:rotate(45deg)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+  .ticker-track{animation:none;width:100%;flex-wrap:wrap;justify-content:center;gap:10px 18px;padding:12px 16px}
+  .ticker-group[aria-hidden="true"]{display:none}
+}
+
+section.s{padding:72px 0;border-top:2px solid var(--ink)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+h2{font-size:clamp(1.9rem,4vw,2.7rem)}
+.sh p{margin:0;max-width:38ch;font:400 13px/1.5 "Space Mono",monospace;color:var(--mute)}
+
+.cards{display:grid;grid-template-columns:1fr;gap:30px}
+.card{border:2px solid var(--ink);background:var(--card);box-shadow:6px 6px 0 var(--ink);display:flex;flex-direction:column;transition:transform .22s ease-out,box-shadow .22s ease-out}
+.card.feat{flex-direction:row}
+.card.feat.rev{flex-direction:row-reverse}
+.win{border:2px solid var(--ink);background:var(--card);box-shadow:6px 6px 0 var(--ink)}
+.card .win{border:0;box-shadow:none;border-bottom:2px solid var(--ink);flex:1.15;min-width:0}
+.card.feat .win{border-bottom:0;border-right:2px solid var(--ink)}
+.card.feat.rev .win{border-right:0;border-left:2px solid var(--ink)}
+.bar{display:flex;gap:6px;padding:8px 12px;border-bottom:2px solid var(--ink);align-items:center;justify-content:space-between}
+.bar-l{display:flex;align-items:center;gap:6px;min-width:0}
+.bar i{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink);display:block;flex:none}
+.bar span{margin-left:6px;font:400 12px "Space Mono",monospace;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar-badge{font:700 11px "Space Mono",monospace;padding:2px 6px;border:1.5px solid var(--ink);background:var(--hi);color:#111;display:none}
+.bar-badge.on{display:inline-block}
+.gal-nav{display:inline-flex;align-items:center;gap:6px;flex:none}
+.gal-nav button{min-width:38px;min-height:38px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:700 15px "Space Mono",monospace;cursor:pointer;line-height:1;padding:2px 8px}
+.gal-nav button:hover{background:var(--hi);color:#111}
+.gal-count{font:400 11px "Space Mono",monospace;color:var(--mute);margin:0 4px;white-space:nowrap}
+
+.vid{display:block;width:100%;aspect-ratio:16/9;background:#111;height:auto}
+.gal{display:flex;flex-direction:column}
+.shot{display:block;width:100%;padding:0;border:0;background:#111;cursor:zoom-in;line-height:0;border-bottom:2px solid var(--ink);touch-action:pan-y}
+.shot:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
+.shot img{width:100%;height:auto;aspect-ratio:16/9;display:block;object-fit:contain}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px}
+.thumbs.t4{grid-template-columns:repeat(4,1fr)}
+.thumbs button{padding:0;border:2px solid var(--ink);background:none;cursor:pointer;line-height:0;opacity:.62;min-height:44px;transition:opacity .14s,box-shadow .14s}
+.thumbs button[aria-pressed="true"]{opacity:1;box-shadow:3px 3px 0 var(--hi)}
+.thumbs button:hover{opacity:.9}
+.thumbs img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.g43 .shot img,.g43 .thumbs img{aspect-ratio:4/3}
+
+/* Animated architecture flow track + travelling dot */
+.flow-wrap{position:relative;margin:0 0 18px;padding-bottom:10px;overflow:hidden}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 4px;align-items:center;font-size:14px;font-weight:700;position:relative;z-index:1}
+.flow li span{display:inline-block;background:var(--card);border:2px solid var(--ink);padding:5px 10px;transition:background-color .22s,border-color .22s,color .22s}
+.flow li+li::before{content:"\203A";margin-right:4px;color:var(--blue)}
+.flow li.pulse span{background:var(--hi);color:#111}
+.flow-rail{position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:2px;background:color-mix(in srgb,var(--dot) 65%,transparent);overflow:hidden}
+.flow-dot{position:absolute;top:0;left:0;width:28px;height:4px;background:var(--blue);animation:flowdot 3.6s linear infinite}
+@keyframes flowdot{0%{transform:translateX(-28px)}100%{transform:translateX(520px)}}
+@media(prefers-reduced-motion:reduce){.flow-dot{display:none}.flow li.pulse span{background:var(--card);color:var(--ink)}}
+
+.body{padding:24px;flex:1;min-width:0}
+.tag{display:inline-block;font:700 12px "Space Mono",monospace;padding:4px 9px;margin-bottom:12px;background:var(--tag-bg);color:var(--tag-ink)}
+.tag.k{background:var(--ink);color:var(--bg)}
+.card h3{font-size:1.5rem;margin-bottom:8px}
+.card p{margin:0 0 14px;color:var(--mute);font-size:16px}
+details{margin:0 0 14px}
+summary{cursor:pointer;font:700 13px "Space Mono",monospace;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:10px 0;min-height:44px}
+details ul{margin:10px 0 0;padding-left:18px;color:var(--mute);font-size:15.5px}
+details li+li{margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:400 12px "Space Mono",monospace;border:1.5px solid var(--ink);padding:3px 8px;background:var(--bg)}
+@media(max-width:860px){
+  .card.feat,.card.feat.rev{flex-direction:column}
+  .card.feat .win,.card.feat.rev .win{border-right:0;border-left:0;border-bottom:2px solid var(--ink)}
+}
+
+dialog{max-width:94vw;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:0;box-shadow:8px 8px 0 var(--ink);margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.76)}
+dialog img{display:block;max-width:92vw;max-height:76vh;width:auto;height:auto;object-fit:contain;background:#111}
+dialog .dbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 14px;font:400 13px "Space Mono",monospace;border-top:2px solid var(--ink)}
+.dnav{display:flex;gap:8px;align-items:center}
+
+.table{border:2px solid var(--ink);background:var(--card);box-shadow:6px 6px 0 var(--ink);margin:0}
+.row{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:16px 22px;border-top:2px dashed var(--dot)}
+.row:first-child{border-top:0}
+.row dt{font:700 13px "Space Mono",monospace;color:var(--mute);padding-top:4px}
+.row dd{margin:0}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:6px}}
+
+ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;counter-reset:s}
+ol.steps li{counter-increment:s;border:2px solid var(--ink);background:var(--card);padding:20px;box-shadow:5px 5px 0 var(--ink);transition:transform .2s ease-out}
+ol.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;background:var(--hi);color:#111;border:2px solid var(--ink);font-weight:700;margin-bottom:12px}
+ol.steps h3{font-size:1.2rem;margin-bottom:6px}
+ol.steps p{margin:0;color:var(--mute);font-size:15.5px}
+
+#contact{background:var(--ink);color:var(--bg);padding:80px 0 36px;border-top:2px solid var(--ink);position:relative;z-index:1}
+#contact .mono.lbl{font-size:13px;color:var(--c-mute);display:block}
+.big{display:block;font-size:clamp(1.4rem,4.6vw,3.1rem);font-weight:700;letter-spacing:-.02em;margin:14px 0 28px;word-break:break-word;text-decoration:none}
+.big:hover{text-decoration:underline;text-underline-offset:6px}
+#contact .btn{border-color:var(--bg);box-shadow:4px 4px 0 var(--hi)}
+
+footer{background:var(--ink);color:var(--bg);padding:0 0 42px}
+.foot{padding-top:24px;border-top:1px solid color-mix(in srgb,var(--bg) 32%,transparent);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;font:400 13px "Space Mono",monospace;color:var(--c-mute)}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot a{display:inline-flex;align-items:center;min-height:44px;padding:6px 8px;color:var(--bg);text-decoration:underline;text-underline-offset:4px;transition:background-color .14s,color .14s}
+.foot a:hover{background:var(--hi);color:#111111;text-decoration:none}
+</style>
+</head>
+<body>
+<a class="skip" href="#hero">Skip to content</a>
+<canvas id="scene" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">MD Ozair Siddique</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#process">How I work</a>
+      <a href="#stack">Stack &amp; CV</a>
+      <a href="#contact">Contact</a>
+      <button class="theme" id="theme" type="button" aria-label="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="btn y s" href="/assets/MD_Ozair_Siddique_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+    </nav>
+  </div>
+  <div class="scroll-prog" id="scroll-prog" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+  <!-- 1. HERO -->
+  <section id="hero">
+    <div class="wrap">
+      <div class="hgrid">
+        <div>
+          <span class="pill in">Open to AI automation roles and projects</span>
+          <h1>I build <span class="hl rot" id="hero-kw">AI systems</span> that run the busywork.</h1>
+          <p class="lede">I’m MD Ozair Siddique, an AI automation engineer in New Delhi. I build voice agents, WhatsApp assistants and CRM workflows with n8n, Vapi and OpenAI, and validate key paths on recorded test runs.</p>
+          <div class="cta in">
+            <a class="btn y mag" href="https://calendly.com/ozairsheikh8542/business-growth-ai-automation-call-with-ozair" target="_blank" rel="noopener noreferrer">Book a call</a>
+            <a class="btn mag" href="mailto:ozairsheikh8542@gmail.com">Email</a>
+            <a class="btn mag" href="/assets/MD_Ozair_Siddique_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+          </div>
+        </div>
+        <div class="bot-slot" aria-hidden="true">
+          <div id="bot-bubble" class="bot-bubble vis"><span>n8n + Vapi agent ready</span></div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div><b><span data-count="3">3</span></b><span>independent builds validated on simulated runs</span></div>
+        <div><b><span data-count="7">7</span><em> tools</em></b><span>on one n8n MCP server behind the voice agent</span></div>
+        <div><b><span data-count="8">8</span><em> tabs</em></b><span>in the hospital CRM that the WhatsApp agent writes to</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOL-NAME TICKER -->
+  <div class="ticker-band" role="region" aria-label="Core automation technologies">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>n8n</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>Vapi Voice AI</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>OpenAI GPT-4.1</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>Pinecone RAG</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>WhatsApp Cloud API</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>GoHighLevel CRM</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>Make.com</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>Google Sheets</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>Google Calendar</span><i class="ticker-dot" aria-hidden="true"></i>
+        <span>Webhooks &amp; MCP</span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span>n8n</span><i class="ticker-dot"></i>
+        <span>Vapi Voice AI</span><i class="ticker-dot"></i>
+        <span>OpenAI GPT-4.1</span><i class="ticker-dot"></i>
+        <span>Pinecone RAG</span><i class="ticker-dot"></i>
+        <span>WhatsApp Cloud API</span><i class="ticker-dot"></i>
+        <span>GoHighLevel CRM</span><i class="ticker-dot"></i>
+        <span>Make.com</span><i class="ticker-dot"></i>
+        <span>Google Sheets</span><i class="ticker-dot"></i>
+        <span>Google Calendar</span><i class="ticker-dot"></i>
+        <span>Webhooks &amp; MCP</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. WORK (alternating media left/right) -->
+  <section class="s" id="work">
+    <div class="wrap">
+      <div class="sh reveal">
+        <h2>Selected work</h2>
+        <p>Independent builds on simulated data. No client results are claimed. I can walk you through any of them on a call.</p>
+      </div>
+
+      <div class="cards">
+        <!-- Project 1: Media Left -->
+        <article class="card feat reveal">
+          <div class="win" data-hover-vid>
+            <div class="bar">
+              <div class="bar-l"><i></i><i></i><i></i><span>demo, 5:56</span></div>
+              <span class="bar-badge" data-vbadge>Hover preview</span>
+            </div>
+            <video class="vid" controls preload="none" playsinline width="1280" height="720" poster="/assets/hospital-voice-poster-480w.webp" src="/assets/hospital-ai-voice-receptionist-demo.mp4" aria-label="Walkthrough of the Hospital AI voice receptionist"></video>
+          </div>
+          <div class="body">
+            <span class="tag">Core booking, reschedule &amp; handoff tested in call</span>
+            <h3>Hospital AI voice receptionist</h3>
+            <p>A caller registers, books and reschedules by voice for a simulated hospital. Consent is checked first, and medical questions route to a separate assistant that states its limits.</p>
+            <div class="flow-wrap">
+              <ol class="flow" aria-label="Voice architecture flow">
+                <li><span>Caller</span></li>
+                <li><span>Vapi</span></li>
+                <li><span>n8n MCP, 7 tools</span></li>
+                <li><span>Google Sheets + Calendar</span></li>
+              </ol>
+              <div class="flow-rail" aria-hidden="true"><div class="flow-dot"></div></div>
+            </div>
+            <details>
+              <summary>Details +</summary>
+              <ul>
+                <li>Hospital CRM rows and Calendar events stay in sync through stored Google_Calendar_Event_IDs</li>
+                <li>Hands off general health questions to an AI information assistant that disclaims diagnosis and flags emergencies</li>
+                <li>01 Patient Lookup and 07 Cancel Appointment tool nodes are wired on the MCP canvas (not exercised in the recorded call)</li>
+                <li>Planned: Pinecone hospital FAQ retrieval and automated WhatsApp reminders</li>
+              </ul>
+            </details>
+            <div class="chips"><span>Vapi</span><span>n8n MCP</span><span>GPT-4.1</span><span>Google Sheets</span><span>Google Calendar</span></div>
+          </div>
+        </article>
+
+        <!-- Project 2: Media Right (alternating) -->
+        <article class="card feat rev reveal">
+          <div class="win gal" data-gal="real-estate">
+            <div class="bar">
+              <div class="bar-l"><i></i><i></i><i></i><span>n8n: lead qualification and routing</span></div>
+              <div class="gal-nav">
+                <button type="button" data-gprev aria-label="Previous screenshot">&#8249;</button>
+                <span class="gal-count" aria-live="polite">1/3</span>
+                <button type="button" data-gnext aria-label="Next screenshot">&#8250;</button>
+              </div>
+            </div>
+            <button class="shot" type="button" aria-label="Enlarge real estate workflow screenshot">
+              <img src="/assets/real-estate-lead-workflow-480w.webp" srcset="/assets/real-estate-lead-workflow-480w.webp 480w, /assets/real-estate-lead-workflow-760w.webp 760w, /assets/real-estate-lead-workflow.webp 1280w" sizes="(max-width: 860px) 92vw, 560px" alt="n8n workflow that validates, de-duplicates, classifies and routes real estate leads" width="1280" height="720" loading="lazy" decoding="async">
+            </button>
+            <div class="thumbs" role="group" aria-label="Real estate system screenshots">
+              <button type="button" aria-pressed="true" data-cap="n8n: lead qualification and routing" data-src="/assets/real-estate-lead-workflow-480w.webp" data-srcset="/assets/real-estate-lead-workflow-480w.webp 480w, /assets/real-estate-lead-workflow-760w.webp 760w, /assets/real-estate-lead-workflow.webp 1280w" data-full="/assets/real-estate-lead-workflow.webp">
+                <img src="/assets/real-estate-lead-workflow-200w.webp" alt="n8n workflow that validates, de-duplicates, classifies and routes real estate leads" width="200" height="113" loading="lazy" decoding="async">
+              </button>
+              <button type="button" aria-pressed="false" data-cap="n8n: AI content publishing" data-src="/assets/real-estate-content-workflow-480w.webp" data-srcset="/assets/real-estate-content-workflow-480w.webp 480w, /assets/real-estate-content-workflow-760w.webp 760w, /assets/real-estate-content-workflow.webp 1280w" data-full="/assets/real-estate-content-workflow.webp">
+                <img src="/assets/real-estate-content-workflow-200w.webp" alt="n8n workflow that generates, validates and publishes a real estate article to WordPress" width="200" height="113" loading="lazy" decoding="async">
+              </button>
+              <button type="button" aria-pressed="false" data-cap="GoHighLevel: sales pipeline dashboard" data-src="/assets/real-estate-ghl-dashboard-480w.webp" data-srcset="/assets/real-estate-ghl-dashboard-480w.webp 480w, /assets/real-estate-ghl-dashboard-760w.webp 760w, /assets/real-estate-ghl-dashboard.webp 1280w" data-full="/assets/real-estate-ghl-dashboard.webp">
+                <img src="/assets/real-estate-ghl-dashboard-200w.webp" alt="GoHighLevel dashboard showing the PrimeNest Realty sales pipeline sandbox" width="200" height="113" loading="lazy" decoding="async">
+              </button>
+            </div>
+          </div>
+          <div class="body">
+            <span class="tag k">Built and tested in a sandbox</span>
+            <h3>AI-powered marketing and lead engine for real estate</h3>
+            <p>Two n8n workflows for a real estate sandbox. One validates, de-duplicates and routes incoming leads toward GoHighLevel. The other drafts, validates and publishes WordPress articles.</p>
+            <div class="flow-wrap">
+              <ol class="flow" aria-label="Real estate lead workflow">
+                <li><span>Webhook</span></li>
+                <li><span>Validate</span></li>
+                <li><span>De-duplicate</span></li>
+                <li><span>AI classify</span></li>
+                <li><span>GoHighLevel</span></li>
+                <li><span>Hot / Warm / Cold</span></li>
+              </ol>
+              <div class="flow-rail" aria-hidden="true"><div class="flow-dot"></div></div>
+            </div>
+            <details>
+              <summary>Details +</summary>
+              <ul>
+                <li>Leads are normalized, validated, checked for duplicates in Google Sheets and classified before Gmail temperature alerts send</li>
+                <li>Code validation runs before and after the OpenAI step so malformed output stops early</li>
+                <li>GoHighLevel PrimeNest Realty sandbox tracks 19 open test opportunities at £0 value (no live client conversion metrics claimed)</li>
+                <li>Companion workflow: request form, AI draft, JSON quality check, WordPress post/excerpt, Gemini featured image and reviewer alert</li>
+                <li>Planned: timed SMS and WhatsApp re-engagement sequence for cold leads</li>
+              </ul>
+            </details>
+            <div class="chips"><span>n8n</span><span>GoHighLevel</span><span>OpenAI</span><span>WordPress</span><span>Gmail</span><span>Webhooks</span></div>
+          </div>
+        </article>
+
+        <!-- Project 3: Media Left -->
+        <article class="card feat reveal">
+          <!-- TODO: Fix the WhatsApp reminder confirmation template bug ("appointment on undefined" missing date interpolation) before re-adding the reminder screenshot to this gallery. -->
+          <div class="win gal g43" data-gal="hospital-wa">
+            <div class="bar">
+              <div class="bar-l"><i></i><i></i><i></i><span>n8n: AI Hospital Assistant workflow</span></div>
+              <div class="gal-nav">
+                <button type="button" data-gprev aria-label="Previous screenshot">&#8249;</button>
+                <span class="gal-count" aria-live="polite">1/4</span>
+                <button type="button" data-gnext aria-label="Next screenshot">&#8250;</button>
+              </div>
+            </div>
+            <button class="shot" type="button" aria-label="Enlarge hospital WhatsApp screenshot">
+              <img src="/assets/hospital-whatsapp-n8n-workflow-480w.webp" srcset="/assets/hospital-whatsapp-n8n-workflow-480w.webp 480w, /assets/hospital-whatsapp-n8n-workflow-760w.webp 760w, /assets/hospital-whatsapp-n8n-workflow.webp 1280w" sizes="(max-width: 860px) 92vw, 560px" alt="n8n workflow with WhatsApp trigger, AI agent, intent routing, Pinecone knowledge base and scheduled triggers" width="1280" height="960" loading="lazy" decoding="async">
+            </button>
+            <div class="thumbs t4" role="group" aria-label="Hospital WhatsApp assistant screenshots">
+              <button type="button" aria-pressed="true" data-cap="n8n: AI Hospital Assistant workflow" data-src="/assets/hospital-whatsapp-n8n-workflow-480w.webp" data-srcset="/assets/hospital-whatsapp-n8n-workflow-480w.webp 480w, /assets/hospital-whatsapp-n8n-workflow-760w.webp 760w, /assets/hospital-whatsapp-n8n-workflow.webp 1280w" data-full="/assets/hospital-whatsapp-n8n-workflow.webp">
+                <img src="/assets/hospital-whatsapp-n8n-workflow-200w.webp" alt="n8n workflow with WhatsApp trigger, AI agent, intent routing, Pinecone knowledge base and scheduled triggers" width="200" height="150" loading="lazy" decoding="async">
+              </button>
+              <button type="button" aria-pressed="false" data-cap="Google Sheets: hospital CRM with 8 tabs" data-src="/assets/hospital-whatsapp-crm-sheet-480w.webp" data-srcset="/assets/hospital-whatsapp-crm-sheet-480w.webp 480w, /assets/hospital-whatsapp-crm-sheet-760w.webp 760w, /assets/hospital-whatsapp-crm-sheet.webp 1280w" data-full="/assets/hospital-whatsapp-crm-sheet.webp">
+                <img src="/assets/hospital-whatsapp-crm-sheet-200w.webp" alt="Google Sheets hospital operations CRM showing appointments, escalations queue and conversation state" width="200" height="150" loading="lazy" decoding="async">
+              </button>
+              <button type="button" aria-pressed="false" data-cap="WhatsApp: booking an appointment" data-src="/assets/hospital-whatsapp-booking-chat-480w.webp" data-srcset="/assets/hospital-whatsapp-booking-chat-480w.webp 480w, /assets/hospital-whatsapp-booking-chat-760w.webp 760w, /assets/hospital-whatsapp-booking-chat.webp 1280w" data-full="/assets/hospital-whatsapp-booking-chat.webp">
+                <img src="/assets/hospital-whatsapp-booking-chat-200w.webp" alt="WhatsApp chat where the hospital assistant collects booking fields and confirms a slot" width="200" height="150" loading="lazy" decoding="async">
+              </button>
+              <button type="button" aria-pressed="false" data-cap="WhatsApp: hospital timings, diagnostics booking and cancellation" data-src="/assets/hospital-whatsapp-timings-cancel-chat-480w.webp" data-srcset="/assets/hospital-whatsapp-timings-cancel-chat-480w.webp 480w, /assets/hospital-whatsapp-timings-cancel-chat-760w.webp 760w, /assets/hospital-whatsapp-timings-cancel-chat.webp 1280w" data-full="/assets/hospital-whatsapp-timings-cancel-chat.webp">
+                <img src="/assets/hospital-whatsapp-timings-cancel-chat-200w.webp" alt="WhatsApp chat answering hospital timings, booking diagnostics and cancelling an appointment" width="200" height="150" loading="lazy" decoding="async">
+              </button>
+            </div>
+          </div>
+          <div class="body">
+            <span class="tag">Booking, RAG FAQ &amp; cancellation tested in chats</span>
+            <h3>Hospital AI WhatsApp assistant using n8n and RAG</h3>
+            <p>Patients book, reschedule and cancel in WhatsApp chat and get hospital answers grounded in the hospital’s own documents. Complaints and emergencies route to staff.</p>
+            <div class="flow-wrap">
+              <ol class="flow" aria-label="Hospital WhatsApp assistant flow">
+                <li><span>WhatsApp</span></li>
+                <li><span>Conversation state</span></li>
+                <li><span>AI agent + Pinecone RAG</span></li>
+                <li><span>Intent router</span></li>
+                <li><span>Calendar + Hospital CRM</span></li>
+              </ol>
+              <div class="flow-rail" aria-hidden="true"><div class="flow-dot"></div></div>
+            </div>
+            <details>
+              <summary>Details +</summary>
+              <ul>
+                <li>Asks for missing booking fields first, verifies Google Calendar slots and logs appointments in an 8-tab Google Sheets hospital CRM</li>
+                <li>Hospital timings and FAQs retrieve answers from Google Drive documents indexed in Pinecone</li>
+                <li>Complaints (Doctor) and urgent emergencies (Emergency Team) land in the CRM Active Escalations queue</li>
+                <li>Sandbox chats verified booking, timings Q&amp;A, cancellation and reminders; post-visit feedback trigger is wired on canvas (reminder reply date template TODO tracked before live rollout)</li>
+              </ul>
+            </details>
+            <div class="chips"><span>n8n</span><span>WhatsApp Cloud API</span><span>OpenAI</span><span>Pinecone</span><span>Google Drive</span><span>Google Sheets</span><span>Google Calendar</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. HOW I WORK (reordered right after Work) -->
+  <section class="s" id="process">
+    <div class="wrap">
+      <div class="sh reveal">
+        <h2>How I work</h2>
+        <p>The same four steps across independent workflow builds.</p>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3>Map the manual work</h3><p>Write down who does what today and where time and leads are lost.</p></li>
+        <li class="reveal" style="--d:70ms"><h3>Build small pieces</h3><p>One modular workflow per job, each with a clear input and output.</p></li>
+        <li class="reveal" style="--d:140ms"><h3>Validate first</h3><p>Check payloads and AI output in code before anything touches a CRM or calendar.</p></li>
+        <li class="reveal" style="--d:210ms"><h3>Test and document</h3><p>Run workflows against simulated scenarios, log known limits and keep a walkthrough.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. STACK & CV MERGED (zero duplicate Education row, single header/hero Resume CTA) -->
+  <section class="s" id="stack">
+    <div class="wrap">
+      <div class="sh reveal">
+        <h2>Stack &amp; background</h2>
+        <p>Tools used across the builds above, alongside engineering background and certifications.</p>
+      </div>
+      <dl class="table reveal">
+        <div class="row"><dt>Orchestration</dt><dd class="chips"><span>n8n</span><span>Make.com</span><span>Webhooks</span><span>REST APIs</span><span>MCP</span></dd></div>
+        <div class="row"><dt>AI &amp; Knowledge</dt><dd class="chips"><span>OpenAI API</span><span>GPT-4.1</span><span>RAG</span><span>Pinecone</span><span>LangChain</span><span>Output validation</span></dd></div>
+        <div class="row"><dt>Channels</dt><dd class="chips"><span>Vapi</span><span>WhatsApp Cloud API</span><span>Gmail</span><span>WordPress</span></dd></div>
+        <div class="row"><dt>Data &amp; CRM</dt><dd class="chips"><span>Google Sheets</span><span>Google Calendar</span><span>GoHighLevel</span></dd></div>
+        <div class="row"><dt>Programming</dt><dd class="chips"><span>Python fundamentals</span></dd></div>
+        <div class="row"><dt>Experience</dt><dd><b>Freelance Automation Specialist</b>, January 2025 to present. Builds workflow automation for lead handling, customer communication, qualification, follow-up and CRM updates, from requirements through testing and refinement.</dd></div>
+        <div class="row"><dt>Focus</dt><dd>Real estate and hospital workflow automation, with AI agents, CRM integrations and WhatsApp Business workflows.</dd></div>
+        <div class="row"><dt>Education</dt><dd>B.Tech in Computer Science, Rajiv Gandhi Proudyogiki Vishwavidyalaya (2026–2030).</dd></div>
+        <div class="row"><dt>Certifications</dt><dd class="chips"><span>AWS AI &amp; ML Scholars (2026 challenge completion)</span><span>Agentic AI Foundation Associate</span><span>Introduction to Programming Using Python</span></dd></div>
+      </dl>
+    </div>
+  </section>
+  <!-- 5. CONTACT -->
+  <section id="contact" aria-labelledby="contact-lbl">
+    <div class="wrap">
+      <span class="mono lbl" id="contact-lbl">Contact</span>
+      <a class="big" href="mailto:ozairsheikh8542@gmail.com">ozairsheikh8542@gmail.com</a>
+      <a class="btn y mag" href="https://calendly.com/ozairsheikh8542/business-growth-ai-automation-call-with-ozair" target="_blank" rel="noopener noreferrer">Book a call</a>
+    </div>
+  </section>
+</main>
+
+<!-- SEMANTIC FOOTER (LinkedIn + GitHub in footer only) -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <span>© 2026 MD Ozair Siddique. New Delhi, India.</span>
+      <!-- TODO: Confirm canonical GitHub username (ozairsiddique-builds vs ozairsiddique8542-design) -->
+      <div class="foot-links" aria-label="Social profiles">
+        <a href="https://www.linkedin.com/in/md-ozair-siddique-4731983b1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/ozairsiddique-builds" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-label="Project screenshot preview">
+  <img id="dlg-img" alt="">
+  <div class="dbar">
+    <span id="dlg-cap"></span>
+    <div class="dnav">
+      <button type="button" class="btn s" id="dlg-prev" aria-label="Previous screenshot">Prev</button>
+      <button type="button" class="btn s" id="dlg-next" aria-label="Next screenshot">Next</button>
+      <button type="button" class="btn y s" id="dlg-close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script defer src="/vendor/three.min.js"></script>
+<script>
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  /* 1. Lightbox & Gallery Controls (Arrow Keys, Prev/Next, Touch Swipe, Focus Return) */
+  var galleries = document.querySelectorAll('.gal');
+  var dlg = document.getElementById('dlg');
+  var dimg = document.getElementById('dlg-img');
+  var dcap = document.getElementById('dlg-cap');
+  var dPrev = document.getElementById('dlg-prev');
+  var dNext = document.getElementById('dlg-next');
+  var dClose = document.getElementById('dlg-close');
+  var activeGalleryApi = null;
+  var openerEl = null;
+
+  galleries.forEach(function (g) {
+    var mainImg = g.querySelector('.shot img');
+    var shotBtn = g.querySelector('.shot');
+    var barTitle = g.querySelector('.bar span');
+    var countEl = g.querySelector('.gal-count');
+    var thumbs = Array.prototype.slice.call(g.querySelectorAll('.thumbs button'));
+    var prevBtn = g.querySelector('[data-gprev]');
+    var nextBtn = g.querySelector('[data-gnext]');
+    var currentIdx = 0;
+
+    function selectIndex(idx, moveThumbFocus) {
+      currentIdx = (idx + thumbs.length) % thumbs.length;
+      var activeBtn = thumbs[currentIdx];
+      var im = activeBtn.querySelector('img');
+      thumbs.forEach(function (btn, i) {
+        btn.setAttribute('aria-pressed', i === currentIdx ? 'true' : 'false');
+      });
+      if (activeBtn.dataset.srcset) mainImg.srcset = activeBtn.dataset.srcset;
+      mainImg.src = activeBtn.dataset.src || im.src;
+      mainImg.alt = im.alt;
+      barTitle.textContent = activeBtn.dataset.cap || '';
+      if (countEl) countEl.textContent = (currentIdx + 1) + '/' + thumbs.length;
+      if (moveThumbFocus) activeBtn.focus();
+      if (dlg && dlg.open && activeGalleryApi === api) {
+        dimg.src = activeBtn.dataset.full || activeBtn.dataset.src || im.src;
+        dimg.alt = im.alt;
+        dcap.textContent = activeBtn.dataset.cap || '';
+      }
+    }
+
+    var api = {
+      next: function () { selectIndex(currentIdx + 1, false); },
+      prev: function () { selectIndex(currentIdx - 1, false); }
+    };
+
+    thumbs.forEach(function (b, idx) {
+      b.addEventListener('click', function () { selectIndex(idx, false); });
+      b.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); selectIndex(idx + 1, true); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); selectIndex(idx - 1, true); }
+        else if (e.key === 'Home') { e.preventDefault(); selectIndex(0, true); }
+        else if (e.key === 'End') { e.preventDefault(); selectIndex(thumbs.length - 1, true); }
+      });
+    });
+
+    if (prevBtn) prevBtn.addEventListener('click', function () { selectIndex(currentIdx - 1, false); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { selectIndex(currentIdx + 1, false); });
+
+    if (shotBtn) {
+      var sx = 0, sy = 0;
+      shotBtn.addEventListener('touchstart', function (e) {
+        if (e.changedTouches && e.changedTouches[0]) {
+          sx = e.changedTouches[0].clientX;
+          sy = e.changedTouches[0].clientY;
         }
-      })()
-    </script>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+      }, { passive: true });
+      shotBtn.addEventListener('touchend', function (e) {
+        if (!e.changedTouches || !e.changedTouches[0]) return;
+        var dx = e.changedTouches[0].clientX - sx;
+        var dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+          selectIndex(dx < 0 ? currentIdx + 1 : currentIdx - 1, false);
+        }
+      }, { passive: true });
+
+      shotBtn.addEventListener('click', function () {
+        if (!dlg) return;
+        openerEl = document.activeElement;
+        activeGalleryApi = api;
+        var activeBtn = thumbs[currentIdx];
+        dimg.src = (activeBtn && activeBtn.dataset.full) || mainImg.currentSrc || mainImg.src;
+        dimg.alt = mainImg.alt;
+        dcap.textContent = barTitle.textContent;
+        if (dlg.showModal) {
+          dlg.showModal();
+          if (dClose) dClose.focus();
+        }
+      });
+    }
+  });
+
+  if (dlg) {
+    if (dPrev) dPrev.addEventListener('click', function () { if (activeGalleryApi) activeGalleryApi.prev(); });
+    if (dNext) dNext.addEventListener('click', function () { if (activeGalleryApi) activeGalleryApi.next(); });
+    if (dClose) dClose.addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' && activeGalleryApi) { e.preventDefault(); activeGalleryApi.next(); }
+      else if (e.key === 'ArrowLeft' && activeGalleryApi) { e.preventDefault(); activeGalleryApi.prev(); }
+    });
+    var dsx = 0;
+    dlg.addEventListener('touchstart', function (e) { if (e.changedTouches && e.changedTouches[0]) dsx = e.changedTouches[0].clientX; }, { passive: true });
+    dlg.addEventListener('touchend', function (e) {
+      if (!e.changedTouches || !e.changedTouches[0] || !activeGalleryApi) return;
+      var dx = e.changedTouches[0].clientX - dsx;
+      if (Math.abs(dx) > 45) {
+        if (dx < 0) activeGalleryApi.next();
+        else activeGalleryApi.prev();
+      }
+    }, { passive: true });
+    dlg.addEventListener('close', function () {
+      if (openerEl && typeof openerEl.focus === 'function') openerEl.focus();
+      openerEl = null;
+    });
+  }
+
+  /* 2. Theme Toggle with Circular View-Transition Reveal */
+  var themeBtn = document.getElementById('theme');
+  var root = document.documentElement;
+  var mqDark = window.matchMedia('(prefers-color-scheme: dark)');
+  function getEffectiveTheme() {
+    return root.getAttribute('data-theme') || (mqDark.matches ? 'dark' : 'light');
+  }
+  function syncThemeLabel() {
+    if (!themeBtn) return;
+    themeBtn.setAttribute('aria-label', getEffectiveTheme() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = getEffectiveTheme() === 'dark' ? 'light' : 'dark';
+      function applyTheme() {
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        syncThemeLabel();
+      }
+      if (!reduce && typeof document.startViewTransition === 'function') {
+        var rect = themeBtn.getBoundingClientRect();
+        var cx = rect.left + rect.width / 2;
+        var cy = rect.top + rect.height / 2;
+        var maxR = Math.hypot(Math.max(cx, window.innerWidth - cx), Math.max(cy, window.innerHeight - cy));
+        var vt = document.startViewTransition(applyTheme);
+        vt.ready.then(function () {
+          document.documentElement.animate(
+            { clipPath: ['circle(0px at ' + cx + 'px ' + cy + 'px)', 'circle(' + maxR + 'px at ' + cx + 'px ' + cy + 'px)'] },
+            { duration: 420, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', pseudoElement: '::view-transition-new(root)' }
+          );
+        }).catch(function () {});
+      } else {
+        applyTheme();
+      }
+    });
+    mqDark.addEventListener('change', syncThemeLabel);
+    syncThemeLabel();
+  }
+
+  /* 3. Nav aria-current Scrollspy + Scroll Progress Bar (cached metrics, zero forced reflow) */
+  var progBar = document.getElementById('scroll-prog');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('header nav a[href^="#"]'));
+  var trackedIds = navLinks.map(function (a) { return a.getAttribute('href').slice(1); });
+  var metricDocH = 1;
+  var metricFullH = 1;
+  var metricViewH = 0;
+  var secOffsets = [];
+
+  var metricsReady = false;
+  function cacheScrollMetrics() {
+    metricsReady = true;
+    metricViewH = window.innerHeight || 1;
+    metricFullH = document.documentElement.scrollHeight || metricViewH;
+    metricDocH = Math.max(1, metricFullH - metricViewH);
+    secOffsets = trackedIds.map(function (id) {
+      var el = document.getElementById(id);
+      return { id: id, top: el ? el.offsetTop : 0 };
+    });
+  }
+
+  var navLockId = '';
+  var navClickLockTimer = 0;
+
+  function updateScrollUI() {
+    if (!metricsReady) return;
+    var sy = window.scrollY;
+    var ratio = Math.max(0, Math.min(1, sy / metricDocH));
+    var currentId = navLockId;
+    if (!currentId) {
+      var offset = sy + 120;
+      var atBottom = metricViewH + sy >= metricFullH - 120;
+      if (atBottom && secOffsets.length) {
+        currentId = secOffsets[secOffsets.length - 1].id;
+      } else {
+        secOffsets.forEach(function (entry) {
+          if (entry.top <= offset) currentId = entry.id;
+        });
+      }
+    }
+    if (progBar) progBar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+    navLinks.forEach(function (a) {
+      var id = a.getAttribute('href').slice(1);
+      if (id === currentId) a.setAttribute('aria-current', 'location');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  navLinks.forEach(function (a) {
+    a.addEventListener('click', function () {
+      var targetId = a.getAttribute('href').slice(1);
+      if (!metricsReady) cacheScrollMetrics();
+      navLockId = targetId;
+      clearTimeout(navClickLockTimer);
+      updateScrollUI();
+      navClickLockTimer = setTimeout(function () {
+        navLockId = '';
+        cacheScrollMetrics();
+        updateScrollUI();
+      }, 900);
+    });
+  });
+  window.addEventListener('scroll', function () {
+    cacheScrollMetrics();
+    updateScrollUI();
+  }, { passive: true });
+  window.addEventListener('resize', function () {
+    if (!metricsReady) return;
+    cacheScrollMetrics();
+    updateScrollUI();
+  }, { passive: true });
+  if (window.location.hash) {
+    window.addEventListener('load', function () {
+      requestAnimationFrame(function () {
+        cacheScrollMetrics();
+        updateScrollUI();
+      });
+    }, { once: true });
+  }
+  document.querySelectorAll('details').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      cacheScrollMetrics();
+      updateScrollUI();
+    });
+  });
+
+  /* 4. Hover Video Preview (keeps preload="none" until desktop hover) */
+  var vidWrap = document.querySelector('[data-hover-vid]');
+  if (vidWrap && finePointer && !reduce) {
+    var vid = vidWrap.querySelector('video');
+    var badge = vidWrap.querySelector('[data-vbadge]');
+    var userInteracted = false;
+    var previewActive = false;
+    if (vid) {
+      vid.addEventListener('pointerdown', function () {
+        userInteracted = true;
+        previewActive = false;
+        vid.muted = false;
+        if (badge) badge.classList.remove('on');
+      });
+      vid.addEventListener('play', function () {
+        if (!previewActive) {
+          userInteracted = true;
+          if (badge) badge.classList.remove('on');
+        }
+      });
+      vidWrap.addEventListener('pointerenter', function () {
+        if (!userInteracted && vid.paused) {
+          previewActive = true;
+          vid.muted = true;
+          vid.preload = 'metadata';
+          vid.play().then(function () {
+            if (previewActive && badge) { badge.textContent = 'Muted preview'; badge.classList.add('on'); }
+          }).catch(function () { previewActive = false; });
+        }
+      });
+      vidWrap.addEventListener('pointerleave', function () {
+        if (badge) badge.classList.remove('on');
+        if (previewActive && !userInteracted) {
+          previewActive = false;
+          vid.pause();
+          try {
+            vid.currentTime = 0;
+            vid.load();
+          } catch (e) {}
+        }
+      });
+    }
+  }
+
+  /* 5 & 6. Deferred UI Polish (Reveals, Counters, Hero Keyword, Flow Pulse, Tilt, Bubble) */
+  function initEffects() {
+  if (!reduce) {
+    // Scroll reveals
+    var reveals = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      var revObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in');
+            revObs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      reveals.forEach(function (el) { revObs.observe(el); });
+    } else {
+      reveals.forEach(function (el) { el.classList.add('is-in'); });
+    }
+
+    // Stat counters
+    var counters = document.querySelectorAll('[data-count]');
+    function animateCounter(el) {
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      if (isNaN(target)) return;
+      var start = performance.now();
+      var dur = 380;
+      var lastVal = el.textContent;
+      function tickCount(now) {
+        var p = Math.min(1, (now - start) / dur);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var nextVal = String(Math.round(target * eased));
+        if (nextVal !== lastVal) {
+          el.textContent = nextVal;
+          lastVal = nextVal;
+        }
+        if (p < 1) requestAnimationFrame(tickCount);
+      }
+      requestAnimationFrame(tickCount);
+    }
+    if ('IntersectionObserver' in window) {
+      var cntObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            animateCounter(entry.target);
+            cntObs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.2 });
+      function observeCounters() {
+        setTimeout(function () {
+          counters.forEach(function (el) { cntObs.observe(el); });
+        }, 120);
+      }
+      if (document.readyState === 'complete') observeCounters();
+      else window.addEventListener('load', observeCounters, { once: true });
+    }
+
+    // Hero keyword rotation (fixed-height wrap-safe phrases)
+    var kwEl = document.getElementById('hero-kw');
+    if (kwEl) {
+      var words = ['AI systems', 'AI agents', 'voice bots', 'workflows'];
+      var kwIdx = 0;
+      setInterval(function () {
+        if (document.hidden) return;
+        kwEl.classList.add('swapping');
+        setTimeout(function () {
+          kwIdx = (kwIdx + 1) % words.length;
+          kwEl.textContent = words[kwIdx];
+          kwEl.classList.remove('swapping');
+        }, 200);
+      }, 2800);
+    }
+
+    // Architecture chip active step pulse (runs only when visible in viewport)
+    document.querySelectorAll('.flow').forEach(function (flowEl) {
+      var items = flowEl.querySelectorAll('li');
+      if (!items.length) return;
+      var activeStep = 0;
+      var flowTimer = 0;
+      function stepOnce() {
+        if (document.hidden) return;
+        items.forEach(function (li, idx) {
+          if (idx === activeStep) li.classList.add('pulse');
+          else li.classList.remove('pulse');
+        });
+        activeStep = (activeStep + 1) % items.length;
+      }
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          var vis = entries[0] && entries[0].isIntersecting;
+          if (vis && !flowTimer) {
+            stepOnce();
+            flowTimer = setInterval(stepOnce, 650);
+          } else if (!vis && flowTimer) {
+            clearInterval(flowTimer);
+            flowTimer = 0;
+          }
+        }, { threshold: 0.05 }).observe(flowEl);
+      }
+    });
+
+    // Subtle desktop card tilt & magnetic buttons
+    if (finePointer) {
+      document.querySelectorAll('.card, ol.steps li').forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          var r = card.getBoundingClientRect();
+          var rx = ((e.clientY - r.top) / r.height - 0.5) * -2.2;
+          var ry = ((e.clientX - r.left) / r.width - 0.5) * 2.2;
+          card.style.transform = 'perspective(900px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+        });
+        card.addEventListener('pointerleave', function () {
+          card.style.transform = '';
+        });
+      });
+
+      document.querySelectorAll('.mag').forEach(function (btn) {
+        btn.addEventListener('pointermove', function (e) {
+          var r = btn.getBoundingClientRect();
+          var dx = ((e.clientX - r.left) / r.width - 0.5) * 7;
+          var dy = ((e.clientY - r.top) / r.height - 0.5) * 5;
+          btn.style.transform = 'translate(' + dx.toFixed(1) + 'px,' + dy.toFixed(1) + 'px)';
+        });
+        btn.addEventListener('pointerleave', function () {
+          btn.style.transform = '';
+        });
+      });
+    }
+  }
+
+  /* 6. Robot Speech Bubble Context Cues */
+  var bubble = document.getElementById('bot-bubble');
+  if (bubble) {
+    var bSpan = bubble.querySelector('span');
+    var phrases = [
+      'n8n + Vapi agent ready',
+      'Eyes track your cursor',
+      'Scroll to inspect workflows',
+      'Simulated builds, real code'
+    ];
+    var pIdx = 0;
+    function setBubble(text) {
+      if (bSpan && bSpan.textContent !== text) bSpan.textContent = text;
+    }
+    if (!reduce) {
+      setInterval(function () {
+        if (document.hidden) return;
+        pIdx = (pIdx + 1) % phrases.length;
+        setBubble(phrases[pIdx]);
+      }, 4200);
+      document.querySelectorAll('#work .card').forEach(function (card, idx) {
+        card.addEventListener('pointerenter', function () {
+          var labels = ['Vapi + 7 MCP tools', 'Lead qualification + WP', 'WhatsApp + Pinecone RAG'];
+          setBubble(labels[idx] || phrases[0]);
+        });
+      });
+    }
+  }
+  }
+  if (document.readyState === 'loading') {
+    window.addEventListener('DOMContentLoaded', function () { setTimeout(initEffects, 0); });
+  } else {
+    setTimeout(initEffects, 0);
+  }
+
+  /* 7. Three.js Background Canvas (Deferred init, Eye tracking, Mobile DPR 1.5 cap, Pause when hidden/offscreen) */
+  function initScene() {
+    var canvas = document.getElementById('scene');
+    if (!window.THREE || !canvas) return;
+    var narrowInit = window.innerWidth < 860;
+    var renderer;
+    try {
+      renderer = new window.THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: !narrowInit, powerPreference: 'low-power' });
+    } catch (e) {
+      return;
+    }
+    var THREE = window.THREE;
+    var scene = new THREE.Scene();
+    var cam = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
+    cam.position.z = 10;
+
+    var T = Math.tan(25 * Math.PI / 180);
+    var W = 1, H = 1, aspect = 1, pageH = 1, narrow = false, mx = 0, my = 0;
+    var robot = new THREE.Group();
+    var outl = [], orb = [];
+    scene.add(robot);
+    var S = new THREE.SphereGeometry(1, narrowInit ? 12 : 16, narrowInit ? 8 : 12);
+
+    function mk(geo, c, x, y, z, sx, sy, sz, flat) {
+      var m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: c }));
+      m.position.set(x, y, z);
+      m.scale.set(sx, sy, sz);
+      if (!flat) {
+        var o = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: 0x111111, side: THREE.BackSide }));
+        o.scale.setScalar(1.07);
+        m.add(o);
+        outl.push(o.material);
+      }
+      robot.add(m);
+      return m;
+    }
+
+    mk(S, 0xECE6D8, 0, -1, 0, 0.8, 0.9, 0.7);
+    mk(S, 0xFFFDF6, 0, 0.35, 0, 1, 0.8, 0.85);
+    mk(S, 0x111111, 0, 0.35, 0.62, 0.82, 0.5, 0.42, true);
+    var eyeL = mk(S, 0xFFE15A, -0.3, 0.4, 1.03, 0.1, 0.1, 0.05, true);
+    var eyeR = mk(S, 0xFFE15A, 0.3, 0.4, 1.03, 0.1, 0.1, 0.05, true);
+    mk(new THREE.CylinderGeometry(0.04, 0.04, 0.5, 8), 0x111111, 0, 1.4, 0, 1, 1, 1, true);
+    mk(S, 0xFFE15A, 0, 1.72, 0, 0.14, 0.14, 0.14);
+    mk(S, 0xFFE15A, -1.05, -0.85, 0, 0.2, 0.2, 0.2);
+    mk(S, 0xFFE15A, 1.05, -0.85, 0, 0.2, 0.2, 0.2);
+    var ring = mk(new THREE.TorusGeometry(1.2, 0.05, 6, 28), 0x2447F5, 0, -2, 0, 1, 1, 1, true);
+    ring.rotation.x = Math.PI / 2;
+    [0x2447F5, 0xFFE15A, 0x2E9E4F].forEach(function (c) {
+      orb.push(mk(S, c, 0, 0, 0, 0.13, 0.13, 0.13, true));
+    });
+
+    var TOOLS = [
+      ['n8n', '#EA4B71', 'workflows'],
+      ['Make.com', '#6D00CC', 'scenarios'],
+      ['OpenAI', '#10A37F', 'LLM API'],
+      ['GoHighLevel', '#2EA043', 'CRM'],
+      ['Python', '#3776AB', 'scripts'],
+      ['Vapi', '#7C3AED', 'voice agents'],
+      ['WhatsApp API', '#25D366', 'messaging'],
+      ['Pinecone', '#4F46E5', 'vector DB'],
+      ['Google Sheets', '#0F9D58', 'data'],
+      ['MCP', '#FFE15A', 'tool protocol'],
+      ['Gmail', '#EA4335', 'email'],
+      ['WordPress', '#21759B', 'content']
+    ];
+    var tiles = [];
+
+    function tex(t) {
+      var s = narrowInit ? 0.5 : 1;
+      var c = document.createElement('canvas');
+      c.width = 320 * s;
+      c.height = 200 * s;
+      var x = c.getContext('2d');
+      x.scale(s, s);
+      x.fillStyle = '#111';
+      x.fillRect(16, 16, 296, 176);
+      x.fillStyle = '#FFFDF6';
+      x.fillRect(4, 4, 296, 176);
+      x.fillStyle = t[1];
+      x.fillRect(4, 4, 296, 40);
+      x.lineWidth = 5;
+      x.strokeStyle = '#111';
+      x.strokeRect(6.5, 6.5, 291, 171);
+      x.beginPath();
+      x.moveTo(4, 44);
+      x.lineTo(300, 44);
+      x.stroke();
+      x.fillStyle = '#111';
+      var f = t[0].length > 10 ? 25 : t[0].length > 7 ? 31 : 38;
+      x.font = '700 ' + f + 'px "Space Grotesk",system-ui,sans-serif';
+      x.fillText(t[0], 22, 112);
+      x.font = '400 22px "Space Mono",monospace';
+      x.fillText(t[2], 22, 152);
+      return new THREE.CanvasTexture(c);
+    }
+
+    function layout() {
+      W = window.innerWidth;
+      H = window.innerHeight;
+      aspect = W / Math.max(1, H);
+      narrow = aspect < 0.9 || W < 860;
+      pageH = Math.max(document.documentElement.scrollHeight, H * 2);
+      tiles.forEach(function (m) {
+        m.material.opacity = (narrow || W < 1280) ? 0.22 : 0.52;
+      });
+    }
+
+    function size() {
+      layout();
+      var maxDpr = W < 860 ? 1.5 : 1.75;
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, maxDpr));
+      renderer.setSize(W, H, false);
+      cam.aspect = aspect;
+      cam.updateProjectionMatrix();
+    }
+
+    function colors() {
+      var ink = getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#111';
+      outl.forEach(function (m) { m.color.set(ink); });
+    }
+
+    function place(sy, t, vel) {
+      var s = sy / Math.max(1, H);
+      var hh0 = T * 10;
+      var hw0 = hh0 * aspect;
+      var q = Math.min(s, 1);
+
+      tiles.forEach(function (m, i) {
+        var u = m.userData;
+        var hh = T * (10 - u.z);
+        var hw = hh * aspect;
+        var upp = (2 * hh / Math.max(1, H)) * u.kp;
+        var p = ((i + 0.5) / tiles.length) * pageH;
+        m.position.x = u.side * u.nx * hw;
+        m.position.y = (sy - p) * upp + Math.sin(t * 0.8 + u.ph) * 0.12;
+        m.rotation.y = Math.sin(t * 0.5 + u.ph) * 0.25 - u.side * 0.25 + mx * 0.2;
+        m.rotation.x = vel * 0.01 + Math.cos(t * 0.6 + u.ph) * 0.05;
+        m.rotation.z = -u.side * 0.05;
+      });
+
+      if (narrow) {
+        robot.position.set(hw0 * (0.64 + 0.5 * q), -hh0 * 0.62 + Math.sin(t) * 0.1, 0);
+        robot.scale.setScalar(0.4);
+      } else {
+        robot.position.set(hw0 * (0.52 + (W < 1200 ? 0.62 : 0.42) * q), Math.sin(t * 1.1) * 0.14 + Math.sin(s * 0.8) * hh0 * 0.22 - 0.06, 0);
+        robot.scale.setScalar(1.16 - 0.58 * q);
+      }
+      robot.rotation.y = Math.sin(t * 0.55) * 0.22 + s * 1.15 + mx * 0.55;
+      robot.rotation.x = my * 0.22;
+      robot.rotation.z = -vel * 0.004;
+
+      // Eyes follow cursor + gentle periodic blink
+      var eyeX = mx * 0.14;
+      var eyeY = -my * 0.09;
+      eyeL.position.set(-0.3 + eyeX, 0.4 + eyeY, 1.03);
+      eyeR.position.set(0.3 + eyeX, 0.4 + eyeY, 1.03);
+      var blinkCycle = t % 4.6;
+      var eyeScaleY = (!reduce && blinkCycle > 4.46) ? 0.015 : 0.1;
+      eyeL.scale.y = eyeScaleY;
+      eyeR.scale.y = eyeScaleY;
+
+      orb.forEach(function (o, i) {
+        var a = t * 1.2 + i * 2.1;
+        o.position.set(Math.cos(a) * 1.9, -0.5 + Math.sin(t * 0.9 + i) * 0.5, Math.sin(a) * 1.9);
+      });
+    }
+
+    window.addEventListener('pointermove', function (e) {
+      mx = e.clientX / Math.max(1, window.innerWidth) - 0.5;
+      my = e.clientY / Math.max(1, window.innerHeight) - 0.5;
+      if (slowDevice) scheduleDemandRender();
+    }, { passive: true });
+
+    var lastSy = window.scrollY;
+    var vel = 0;
+    var frameCounter = 0;
+    var rafId = 0;
+    var canvasInView = true;
+    var lastRenderMs = 0;
+    var slowDevice = false;
+    var demandRaf = 0;
+
+    function shouldAnimate() {
+      return !reduce && !document.hidden && canvasInView && !slowDevice;
+    }
+
+    function stopLoop() {
+      if (rafId) {
+        cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+    }
+
+    function renderFrame(ms) {
+      var sy = window.scrollY;
+      vel += ((sy - lastSy) - vel) * 0.15;
+      lastSy = sy;
+      var tStart = performance.now();
+      place(sy, ms / 1000, Math.max(-40, Math.min(40, vel)));
+      renderer.render(scene, cam);
+      if (performance.now() - tStart > 22) {
+        slowDevice = true;
+        stopLoop();
+      }
+    }
+
+    function scheduleDemandRender() {
+      if (demandRaf || document.hidden || !canvasInView) return;
+      demandRaf = requestAnimationFrame(function (ms) {
+        demandRaf = 0;
+        renderFrame(ms);
+      });
+    }
+
+    function startLoop() {
+      if (!rafId && shouldAnimate()) {
+        lastSy = window.scrollY;
+        vel = 0;
+        rafId = requestAnimationFrame(frame);
+      }
+    }
+
+    function frame(ms) {
+      if (!shouldAnimate()) {
+        rafId = 0;
+        return;
+      }
+      rafId = requestAnimationFrame(frame);
+      if (narrow && ms - lastRenderMs < 33) return;
+      lastRenderMs = ms;
+      renderFrame(ms);
+    }
+
+    function go() {
+      size();
+      colors();
+      new MutationObserver(function () {
+        colors();
+        if (slowDevice || reduce) scheduleDemandRender();
+      }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+      mqDark.addEventListener('change', function () {
+        colors();
+        if (slowDevice || reduce) scheduleDemandRender();
+      });
+      window.addEventListener('resize', function () {
+        size();
+        if (reduce || slowDevice) scheduleDemandRender();
+      });
+      window.addEventListener('scroll', function () {
+        if (slowDevice) scheduleDemandRender();
+      }, { passive: true });
+      window.addEventListener('load', layout);
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) stopLoop();
+        else startLoop();
+      });
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          canvasInView = entries[0] ? entries[0].isIntersecting : true;
+          if (!canvasInView) stopLoop();
+          else startLoop();
+        }, { threshold: 0.01 }).observe(canvas);
+      }
+
+      renderFrame(0);
+
+      // Build floating tool tiles incrementally in short chunks so main thread never blocks > 50ms
+      var list = narrowInit ? TOOLS.slice(0, 6) : TOOLS;
+      var tileIdx = 0;
+      function addNextTileBatch() {
+        if (tileIdx < list.length) {
+          var t = list[tileIdx];
+          var i = tileIdx;
+          tileIdx++;
+          var m = new THREE.Mesh(
+            new THREE.PlaneGeometry(2.4, 1.5),
+            new THREE.MeshBasicMaterial({ map: tex(t), transparent: true, depthWrite: false, opacity: (narrow || W < 1280) ? 0.22 : 0.52 })
+          );
+          var z = -4.5 + ((i * 7) % 5) * 1.15;
+          m.userData = {
+            z: z,
+            side: i % 2 ? 1 : -1,
+            nx: 0.94 + ((i * 37) % 10) / 100,
+            kp: 0.8 + ((i * 3) % 5) * 0.1,
+            ph: i * 1.7
+          };
+          m.position.z = z;
+          scene.add(m);
+          tiles.push(m);
+          setTimeout(addNextTileBatch, 25);
+        } else {
+          if (reduce || slowDevice) scheduleDemandRender();
+          else startLoop();
+        }
+      }
+      setTimeout(addNextTileBatch, 25);
+    }
+
+    setTimeout(go, 25);
+  }
+
+  var sceneBooted = false;
+  function bootSceneOnce() {
+    if (sceneBooted) return;
+    sceneBooted = true;
+    initScene();
+  }
+  function startSceneAfterLoad() {
+    var fontReady = document.fonts && document.fonts.ready
+      ? Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 800); })])
+      : Promise.resolve();
+    fontReady.then(function () {
+      if (window.innerWidth < 860) {
+        var idleTimer = setTimeout(bootSceneOnce, 6000);
+        ['scroll', 'pointerdown', 'touchstart'].forEach(function (evt) {
+          window.addEventListener(evt, function () {
+            clearTimeout(idleTimer);
+            bootSceneOnce();
+          }, { once: true, passive: true });
+        });
+      } else if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(bootSceneOnce, { timeout: 350 });
+      } else {
+        setTimeout(bootSceneOnce, 80);
+      }
+    });
+  }
+  if (document.readyState === 'complete') startSceneAfterLoad();
+  else window.addEventListener('load', startSceneAfterLoad, { once: true });
+})();
+</script>
+</body>
 </html>
