@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ozair-portfolio.zarhamm88.workers.dev/sitemap.xml

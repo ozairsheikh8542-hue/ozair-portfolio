@@ -1,75 +1,24 @@
-# React + TypeScript + Vite
+# MD Ozair Siddique — AI Automation Engineer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Static neo-brutalist portfolio for **MD Ozair Siddique** (AI automation engineer based in New Delhi), built around a lightweight root `index.html` with Vite static asset bundling and deployed on Cloudflare Workers (`https://ozair-portfolio.zarhamm88.workers.dev/`).
 
-Currently, two official plugins are available:
+## Stack & Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `index.html` — Single-entry HTML document with inline styles, accessible controls (`dialog`, keyboard/swipe gallery navigation, `aria-current` scrollspy, dark/light theme persistence), `prefers-reduced-motion` support, and deferred Three.js `r128` hero/background scene.
+- `public/assets/` — Static resume PDF (`MD_Ozair_Siddique_Resume.pdf`), compressed demo video (`hospital-ai-voice-receptionist-demo.mp4`), WebP poster/responsive screenshots (`200w`, `480w`, `760w`, full `1280w`), and source `.jpg` assets.
+- `public/fonts/`, `public/vendor/` — Self-hosted Space Grotesk / Space Mono `.woff2` subsets and local `three.min.js` (`r128`) loaded with `defer`.
+- `public/favicon.svg`, `public/og-image.png`, `public/robots.txt`, `public/sitemap.xml` — SEO, structured data, and share assets served cleanly from root `/`.
+- `vite.config.ts` — Minimal Vite static build configuration emitting `dist/`.
 
-## React Compiler
+## Local Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm install
+npm run dev      # Start Vite dev server
+npm run build    # Build production bundle into dist/
+npm run preview  # Preview dist/ locally
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Deployment
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Cloudflare Workers auto-deploys static assets emitted to `dist/`. When updating the CV, replace `public/assets/MD_Ozair_Siddique_Resume.pdf` and rebuild.
